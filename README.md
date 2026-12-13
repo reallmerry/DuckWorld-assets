@@ -1,2 +1,13 @@
-# DuckWorld-assets
-Centralized asset repository and resource pack distribution infrastructure for DuckWorld.
+# DuckWorld · Ресурспак
+
+Здесь публикуются официальные версии ресурспака для Minecraft-сервера **DuckWorld**. В нём собраны текстуры предметов, иконки и элементы игровых меню.
+
+## Как установить
+
+При подключении к DuckWorld разрешите Minecraft загрузить ресурспак сервера. Игра сама предложит нужную версию.
+
+Если хотите установить ресурспак вручную, откройте [раздел релизов](https://github.com/reallmerry/DuckWorld-assets/releases) и скачайте ZIP-файл, прикреплённый к выпуску. Перенесите архив в папку ресурспаков Minecraft и включите его в настройках игры. Распаковывать архив не нужно.
+
+---
+
+[Сайт DuckWorld](https://duckworld.su/) · [Все версии](https://github.com/reallmerry/DuckWorld-assets/releases)
